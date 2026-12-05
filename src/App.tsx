@@ -136,7 +136,7 @@ function App() {
           <div className="relative order-1 mx-auto w-full max-w-[430px] md:order-2 md:justify-self-end">
             <div className="absolute -right-4 -top-5 h-24 w-24 rounded-full border border-forest/20 sm:-right-7 sm:-top-7 sm:h-32 sm:w-32" />
             <div className="relative aspect-[.88/1] overflow-hidden rounded-[48%_48%_18px_18px] bg-[#dbe7d9]">
-              <img src="${import.meta.env.BASE_URL}assets/mypicture.png" alt="Portrait of Darwin Ortozar" className="h-full w-full object-cover object-center" />
+              <img {`${import.meta.env.BASE_URL}assets/mypicture.png`} alt="Portrait of Darwin Ortozar" className="h-full w-full object-cover object-center" />
             </div>
             <div className="absolute -bottom-5 -left-4 flex items-center gap-3 rounded-2xl border border-ink/5 bg-white p-4 shadow-card sm:-left-10">
               <span className="grid h-10 w-10 place-items-center rounded-full bg-lime text-ink"><Sparkles size={18} /></span>

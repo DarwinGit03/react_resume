@@ -14,7 +14,7 @@ export const schoolProjects: Project[] = [
     title: 'Laundry Management System',
     type: 'Web · Desktop · Mobile',
     summary: 'A multi-platform project for managing laundry operations and records.',
-    image: '${import.meta.env.BASE_URL}assets/laundry.png',
+    image: `${import.meta.env.BASE_URL}assets/laundry.png`,
     alt: 'Laundry management system project screen',
     tools: ['HTML / CSS / JavaScript', 'VB.NET', 'MySQL', 'MIT App Inventor'],
   },
